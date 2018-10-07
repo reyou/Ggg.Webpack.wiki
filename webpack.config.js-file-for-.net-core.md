@@ -1,6 +1,7 @@
 ***
 ### Version 1
 ```
+// https://github.com/reyou/Ggg.Webpack/wiki/webpack.config.js-file-for-.net-core
 var path = require("path");
 var webpack = require("webpack");
 
@@ -9,15 +10,16 @@ module.exports = function (env) {
     var isProd = env.NODE_ENV === "production";
 
     // Setup base config for all environments
+    // https://webpack.js.org/configuration/
     var config = {
         target: "web",
         mode: "development",
         entry: {
-            main: "./wwwroot/js/ggg/gggProject.ts"
+            main: "./wwwroot/js/foodception/Foodception.ts"
         },
         output: {
             path: path.join(__dirname, "wwwroot/js/dist"),
-            filename: "[name].js"
+            filename: "foodceptionBundle.js"
         },
         /*This option controls if and how source maps are generated.
     Use the SourceMapDevToolPlugin for a more fine grained configuration. 
@@ -42,10 +44,7 @@ module.exports = function (env) {
         // https://webpack.js.org/plugins/provide-plugin/#usage-jquery
         //ProvidePlugin: Automatically load modules instead of having to import or require them everywhere.
         plugins: [
-            new webpack.ProvidePlugin({
-                $: "jquery",
-                jQuery: "jquery"
-            })
+
         ],
         // https://://webpack.js.org/concepts/modules/
         module: {
@@ -80,5 +79,6 @@ module.exports = function (env) {
 
     return config;
 };
+
 ```
 ***
