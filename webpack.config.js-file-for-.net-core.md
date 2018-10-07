@@ -1,3 +1,4 @@
+### Version 1
 ```
 var path = require("path");
 var webpack = require("webpack");
@@ -79,3 +80,4 @@ module.exports = function (env) {
     return config;
 };
 ```
+***
