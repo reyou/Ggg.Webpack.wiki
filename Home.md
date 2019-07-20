@@ -2,8 +2,8 @@
 * Title:	Installation | webpack
   * Url:	https://webpack.js.org/guides/installation/
 ```
-$ npm install --save-dev webpack
-$ npm install --save-dev webpack-cli
+$ npm install webpack --save-dev 
+$ npm install webpack-cli --save-dev
 ```
 ### package.config
 ```
